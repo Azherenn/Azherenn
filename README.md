@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Magno%20(Azherenn)&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=C%20%C2%B7%20Redes%20%C2%B7%20Seguran%C3%A7a%20Defensiva&descSize=18&descAlignY=58" alt="Cabeçalho" width="100%"/>
 
 <a href="https://github.com/Azherenn">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=T%C3%A9cnico+em+Inform%C3%A1tica+e+Telecom;Estudante+de+Engenharia+de+Software;Construindo+um+IDS%2FIPS+em+C;Blue+team+em+forma%C3%A7%C3%A3o" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=T%C3%A9cnico+em+Inform%C3%A1tica+e+Telecom;Sistemas+de+Computa%C3%A7%C3%A3o+(UFF%2FCEDERJ);Construindo+um+IDS%2FIPS+em+C;Blue+team+em+forma%C3%A7%C3%A3o" alt="Texto animado" />
 </a>
 
 <br/>
@@ -35,9 +35,9 @@ int main(void) {
     Magno eu = {
         .nome      = "Magno (Azherenn)",
         .base      = "Rio de Janeiro, RJ",
-        .formacao  = "Técnico em Informática e Telecom + Engenharia de Software",
+        .formacao  = "Técnico em Informática e Telecom + Sistemas de Computação (UFF/CEDERJ)",
         .foco      = "C, redes e segurança defensiva",
-        .estudando = "ponteiros, tráfego de rede e IA generativa",
+        .estudando = "Cisco CyberOps, monitoramento (Zabbix), C e redes",
         .aberto_a  = "estágio / Jovem Aprendiz em TI e cibersegurança",
     };
 
@@ -59,6 +59,40 @@ Minha história começou na **camada física**: no técnico de Telecom eu calcul
 
 ## 🚀 Projetos
 
+### 🖥️ [zabbix-lab](https://github.com/Azherenn/zabbix-lab) · Monitoramento com Zabbix 7.0 em Docker
+
+Ambiente de monitoramento de infraestrutura montado do zero: **Zabbix Server 7.0 + MySQL + Nginx** rodando via Docker Compose (WSL), coletando métricas de uma **VM Ubuntu Server** em rede bridge por meio do Zabbix Agent em modo passivo. Inclui validação real de triggers de indisponibilidade, reinício e carga de CPU, com evolução para alerta personalizado de força bruta SSH.
+
+**Stack:** Zabbix 7.0 · Docker Compose · Linux (Ubuntu) · MySQL · Nginx · VirtualBox
+
+<details>
+<summary><b>Arquitetura</b></summary>
+
+```mermaid
+flowchart LR
+    W["Docker Compose (WSL)<br/>Zabbix Server + MySQL + Nginx"] -->|porta 10050| V["VM Ubuntu Server<br/>Zabbix Agent 7.0 (passivo)"]
+    W --> U["Painel Web<br/>http://localhost"]
+```
+
+</details>
+
+### ⚡ [Sales Performance Analyzer](https://github.com/Azherenn/High-Performance-Data-Processing) · Python + C
+
+Feito em dupla com o Ricardo. Python é ótimo para gerenciar dados e lento em matemática pesada, então a conta fica numa biblioteca compartilhada em C, chamada pelo Python via `ctypes`. Processa **1 milhão de vendas** guardadas em SQLite e calcula total, média e desvio padrão em **1,6 ms**, contra 33,7 ms do Pandas (**~20x**).
+
+**Stack:** Python · C · SQLite · ctypes · Pandas · NumPy
+
+<details>
+<summary><b>Arquitetura</b></summary>
+
+```mermaid
+flowchart LR
+    D[("SQLite<br/>1M de vendas")] -->|extrai| P["Python<br/>orquestra e mede"]
+    P -->|ponteiros via ctypes| C["Biblioteca em C<br/>total, média, desvio padrão"]
+```
+
+</details>
+
 ### 🛡️ [c-ids](https://github.com/Azherenn/c-ids) · IDS/IPS em C `em desenvolvimento`
 
 Sistema de detecção e prevenção de intrusão feito do zero em C, para entender de verdade como captura de pacotes e detecção de tráfego suspeito funcionam, em vez de usar o Snort ou o Suricata como caixa-preta. É o **primeiro de cinco projetos** do meu roadmap blue team: IDS → Honeypot → Integração → Análise de TLS → EDR com eBPF.
@@ -77,23 +111,6 @@ flowchart LR
     A -->|tráfego suspeito| I[iptables<br/>resposta]
     A --> L[(MySQL<br/>log de eventos)]
     I --> L
-```
-
-</details>
-
-### ⚡ [Sales Performance Analyzer](https://github.com/Azherenn/High-Performance-Data-Processing) · Python + C
-
-Feito em dupla com o Ricardo. Python é ótimo para gerenciar dados e lento em matemática pesada, então a conta fica numa biblioteca compartilhada em C, chamada pelo Python via `ctypes`. Processa **1 milhão de vendas** guardadas em SQLite e calcula total, média e desvio padrão em **1,6 ms**, contra 33,7 ms do Pandas (**~20x**).
-
-**Stack:** Python · C · SQLite · ctypes · Pandas · NumPy
-
-<details>
-<summary><b>Arquitetura</b></summary>
-
-```mermaid
-flowchart LR
-    D[("SQLite<br/>1M de vendas")] -->|extrai| P["Python<br/>orquestra e mede"]
-    P -->|ponteiros via ctypes| C["Biblioteca em C<br/>total, média, desvio padrão"]
 ```
 
 </details>
@@ -134,6 +151,7 @@ Dimensionamento de um enlace óptico de longa distância entre Rio de Janeiro e 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white)
 ![GCC](https://img.shields.io/badge/GCC%20%2F%20Make-A42E2B?style=flat-square&logo=gnu&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
@@ -155,8 +173,9 @@ timeline
     2023 : Conclusão do Técnico em Informática
     2024 : Técnico em Telecomunicações na FAETEC : Jovem Aprendiz em Planejamento na Atento
     2025 : TCC com enlace de fibra óptica RJ a BH : Lab NVIDIA de inferência em GPU : DevFest Rio : Conclusão de Telecom
-    2026 : Top 100 na Maratona Cisco CTF : Aprovação no CCEP : Curso Cisco CyberOps Associate : Início de Engenharia de Software
-    2030 : Previsão de formatura
+    2026 : Top 100 na Maratona Cisco CTF : Aprovação no CCEP : Curso Cisco CyberOps Associate : Lab Zabbix 7.0 em Docker : Aprovação na UFF/CEDERJ
+    2027 : Início em Sistemas de Computação (UFF/CEDERJ) : Prova oficial Cisco CyberOps Associate
+    2029 : Previsão de formatura
 ```
 
 ## 🏆 Certificações e conquistas
@@ -169,7 +188,8 @@ timeline
 
 - 💻 **C**: ponteiros, memória dinâmica e estruturas de dados, com exercícios todos os dias
 - 🛡️ **c-ids**: fundamentos de bytes e memória antes do parser de pacotes
-- 🛰️ **Cisco**: próximo passo da trilha, do CyberOps Associate rumo ao Professional
+- 🛰️ **Cisco**: preparação final para a prova oficial **CyberOps Associate** (02/2027)
+- 🖥️ **Zabbix / Blue Team**: monitoramento de logs e alerta de força bruta SSH via script personalizado
 - 🤖 **IA generativa** (trilha da Alura): `▰▰▰▰▰▰▱▱▱▱` 20 de 30 cursos, com LangChain/RAG, Hugging Face e n8n
 - ⚙️ **Inferência em GPU**: lab da NVIDIA com PyTorch (Tesla T4) concluído em 11/2025
 - 💎 **Ruby**: primeiros passos
