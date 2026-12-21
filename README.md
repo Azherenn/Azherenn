@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Magno%20(Azherenn)&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=C%20%C2%B7%20Redes%20%C2%B7%20Seguran%C3%A7a%20Defensiva&descSize=18&descAlignY=58" alt="Cabeçalho" width="100%"/>
 
 <a href="https://github.com/Azherenn">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=T%C3%A9cnico+em+Inform%C3%A1tica+e+Telecom;Sistemas+de+Computa%C3%A7%C3%A3o+(UFF%2FCEDERJ);Construindo+um+IDS%2FIPS+em+C;Blue+team+em+forma%C3%A7%C3%A3o" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=T%C3%A9cnico+em+Inform%C3%A1tica+e+Telecom;Sistemas+de+Computa%C3%A7%C3%A3o+(UFF);Monitoramento+Zabbix+%26+Docker;Python%2C+C%2C+Redes+e+Ciberseguran%C3%A7a" alt="Texto animado" />
 </a>
 
 <br/>
@@ -35,10 +35,10 @@ int main(void) {
     Magno eu = {
         .nome      = "Magno (Azherenn)",
         .base      = "Rio de Janeiro, RJ",
-        .formacao  = "Técnico em Informática e Telecom + Sistemas de Computação (UFF/CEDERJ)",
+        .formacao  = "Técnico em Informática e Telecom + Sistemas de Computação (UFF)",
         .foco      = "C, redes e segurança defensiva",
         .estudando = "Cisco CyberOps, monitoramento (Zabbix), C e redes",
-        .aberto_a  = "estágio / Jovem Aprendiz em TI e cibersegurança",
+        .aberto_a  = "estágio em TI (Cibersegurança, Redes/Infra e Dados)",
     };
 
     printf("Olá, mundo! Eu sou o %s.\n", eu.nome);
@@ -61,7 +61,7 @@ Minha história começou na **camada física**: no técnico de Telecom eu calcul
 
 ### 🖥️ [zabbix-lab](https://github.com/Azherenn/zabbix-lab) · Monitoramento com Zabbix 7.0 em Docker
 
-Ambiente de monitoramento de infraestrutura montado do zero: **Zabbix Server 7.0 + MySQL + Nginx** rodando via Docker Compose (WSL), coletando métricas de uma **VM Ubuntu Server** em rede bridge por meio do Zabbix Agent em modo passivo. Inclui validação real de triggers de indisponibilidade, reinício e carga de CPU, com evolução para alerta personalizado de força bruta SSH.
+Ambiente de monitoramento de infraestrutura montado do zero: **Zabbix Server 7.0 + MySQL + Nginx** rodando via Docker Compose (WSL), coletando métricas de uma **VM Ubuntu Server** em rede bridge por meio do Zabbix Agent em modo passivo. Inclui validação real de triggers de indisponibilidade, reinício e carga de CPU, além de documentação de arquitetura e troubleshooting.
 
 **Stack:** Zabbix 7.0 · Docker Compose · Linux (Ubuntu) · MySQL · Nginx · VirtualBox
 
@@ -89,28 +89,6 @@ Feito em dupla com o Ricardo. Python é ótimo para gerenciar dados e lento em m
 flowchart LR
     D[("SQLite<br/>1M de vendas")] -->|extrai| P["Python<br/>orquestra e mede"]
     P -->|ponteiros via ctypes| C["Biblioteca em C<br/>total, média, desvio padrão"]
-```
-
-</details>
-
-### 🛡️ [c-ids](https://github.com/Azherenn/c-ids) · IDS/IPS em C `em desenvolvimento`
-
-Sistema de detecção e prevenção de intrusão feito do zero em C, para entender de verdade como captura de pacotes e detecção de tráfego suspeito funcionam, em vez de usar o Snort ou o Suricata como caixa-preta. É o **primeiro de cinco projetos** do meu roadmap blue team: IDS → Honeypot → Integração → Análise de TLS → EDR com eBPF.
-
-Hoje estou nos fundamentos que vêm antes do parser de pacotes: manipulação de bytes, layout de memória e aritmética de ponteiros.
-
-**Stack:** C · raw sockets · iptables · MySQL · GCC/Make · Linux
-
-<details>
-<summary><b>Arquitetura alvo</b></summary>
-
-```mermaid
-flowchart LR
-    T([Tráfego de rede]) --> S[Raw socket<br/>captura de pacotes]
-    S --> A[Análise<br/>de pacotes]
-    A -->|tráfego suspeito| I[iptables<br/>resposta]
-    A --> L[(MySQL<br/>log de eventos)]
-    I --> L
 ```
 
 </details>
@@ -173,8 +151,8 @@ timeline
     2023 : Conclusão do Técnico em Informática
     2024 : Técnico em Telecomunicações na FAETEC : Jovem Aprendiz em Planejamento na Atento
     2025 : TCC com enlace de fibra óptica RJ a BH : Lab NVIDIA de inferência em GPU : DevFest Rio : Conclusão de Telecom
-    2026 : Top 100 na Maratona Cisco CTF : Aprovação no CCEP : Curso Cisco CyberOps Associate : Lab Zabbix 7.0 em Docker : Aprovação na UFF/CEDERJ
-    2027 : Início em Sistemas de Computação (UFF/CEDERJ) : Prova oficial Cisco CyberOps Associate
+    2026 : Top 100 na Maratona Cisco CTF : Aprovação no CCEP : Curso Cisco CyberOps Associate : Lab Zabbix 7.0 em Docker : Aprovação na UFF
+    2027 : Início em Sistemas de Computação (UFF) : Prova oficial Cisco CyberOps Associate
     2029 : Previsão de formatura
 ```
 
@@ -182,21 +160,21 @@ timeline
 
 - 🔐 **CCEP**: Certified Cybersecurity Educator Professional, Red Team Leaders (04/2026)
 - 🛡️ **Cisco CyberOps Associate** (curso concluído, 06/2026) e **Cisco Ethical Hacker** (curso)
+- 🌎 **Cisco Cyber Games Américas 2026 (CTF Internacional)**: Top 100 na trilha em português
 - 🥇 **Top 100** individual na 12ª Maratona CiberEducação Cisco (CTF)
 
 ## 📚 Estudando agora
 
 - 💻 **C**: ponteiros, memória dinâmica e estruturas de dados, com exercícios todos os dias
-- 🛡️ **c-ids**: fundamentos de bytes e memória antes do parser de pacotes
 - 🛰️ **Cisco**: preparação final para a prova oficial **CyberOps Associate** (02/2027)
-- 🖥️ **Zabbix / Blue Team**: monitoramento de logs e alerta de força bruta SSH via script personalizado
+- 🖥️ **Zabbix / Infraestrutura**: monitoramento com Zabbix 7.0, Docker e Linux
 - 🤖 **IA generativa** (trilha da Alura): `▰▰▰▰▰▰▱▱▱▱` 20 de 30 cursos, com LangChain/RAG, Hugging Face e n8n
 - ⚙️ **Inferência em GPU**: lab da NVIDIA com PyTorch (Tesla T4) concluído em 11/2025
 - 💎 **Ruby**: primeiros passos
 
 ## 📫 Vamos conversar?
 
-Estou buscando estágio ou vaga de Jovem Aprendiz em TI, com foco em cibersegurança. Se você trabalha com redes, segurança defensiva ou C, vou gostar de trocar uma ideia.
+Estou buscando estágio em TI (Cibersegurança, Redes/Infraestrutura, Dados ou IA). Se você atua nessas áreas, vou gostar de trocar uma ideia.
 
 <div align="center">
 
