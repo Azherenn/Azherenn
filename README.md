@@ -107,7 +107,7 @@ Dimensionamento de um enlace óptico de longa distância entre Rio de Janeiro e 
 
 **Linguagens e dados**<br/>
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=pytorch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -141,13 +141,13 @@ Dimensionamento de um enlace óptico de longa distância entre Rio de Janeiro e 
 
 **Idiomas:** Português (nativo) · Inglês (B1)
 
-## 🞵 Trajetória
+## 🧭 Trajetória
 
 ```mermaid
 timeline
     title Minha jornada
     2020 : Início do Técnico em Informática na FAETEC
-%   2023 : Conclusã do Técnico em Informática
+    2023 : Conclusão do Técnico em Informática
     2024 : Técnico em Telecomunicações na FAETEC : Jovem Aprendiz em Planejamento na Atento
     2025 : TCC com enlace de fibra óptica RJ a BH : Lab NVIDIA de inferência em GPU : DevFest Rio : Conclusão de Telecom
     2026 : Top 100 na Maratona Cisco CTF : Aprovação no CCEP : Curso Cisco CyberOps Associate : Lab Zabbix 7.0 em Docker : Aprovação na UFF
