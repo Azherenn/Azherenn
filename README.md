@@ -10,7 +10,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/magno-ferreira-ti/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://img.shields.io/badge/Rio_de_Janeiro-RJ-1f6feb?style=for-the-badge" alt="Rio de Janeiro"/>
+<img src="https://img.shields.io/badge/Rio_de_Janeiro-RJ-1f6feb?style=for-the-badge&logoColor=white" alt="Rio de Janeiro"/>
 <img src="https://img.shields.io/badge/Aberto_a-Est%C3%A1gio_em_TI-2ea043?style=for-the-badge" alt="Aberto a estágio em TI"/>
 
 </div>
@@ -37,7 +37,7 @@ int main(void) {
         .base      = "Rio de Janeiro, RJ",
         .formacao  = "Técnico em Informática e Telecom + Sistemas de Computação (UFF)",
         .foco      = "C, redes e segurança defensiva",
-        .estudando = "Cisco CyberOps, monitoramento (Zabbix), C e redes",
+        .estudando = "CCNA Cybersecurity (200-201), monitoramento (Zabbix), Linux, Python e C",
         .aberto_a  = "estágio em TI (Cibersegurança, Redes/Infra e Dados)",
     };
 
@@ -59,19 +59,19 @@ Minha história começou na **camada física**: no técnico de Telecom eu calcul
 
 ## 🚀 Projetos
 
-### 🖥️ [zabbix-lab](https://github.com/Azherenn/zabbix-lab) · Monitoramento com Zabbix 7.0 em Docker
+### 🖥️ [zabbix-lab](https://github.com/Azherenn/zabbix-lab) · Monitoramento com Zabbix 7.0 e Detecção SSH (Blue Team)
 
-Ambiente de monitoramento de infraestrutura montado do zero: **Zabbix Server 7.0 + MySQL + Nginx** rodando via Docker Compose (WSL), coletando métricas de uma **VM Ubuntu Server** em rede bridge por meio do Zabbix Agent em modo passivo. Inclui validação real de triggers de indisponibilidade, reinício e carga de CPU, além de documentação de arquitetura e troubleshooting.
+Ambiente de monitoramento e detecção montado do zero: **Zabbix Server 7.0 + MySQL + Nginx** em Docker Compose (WSL), monitorando uma **VM Ubuntu Server** em rede bridge via Zabbix Agent (modo passivo). Além de triggers de indisponibilidade, reinício e CPU, inclui um **script próprio em Python** que analisa `/var/log/auth.log` (com menor privilégio via grupo `adm`), exposto ao Zabbix por `UserParameter`, disparando alerta `Warning` em tentativas de força bruta SSH.
 
-**Stack:** Zabbix 7.0 · Docker Compose · Linux (Ubuntu) · MySQL · Nginx · VirtualBox
+**Stack:** Zabbix 7.0 · Python · Docker Compose · Linux (Ubuntu) · MySQL · Nginx · VirtualBox
 
 <details>
 <summary><b>Arquitetura</b></summary>
 
 ```mermaid
 flowchart LR
-    W["Docker Compose (WSL)<br/>Zabbix Server + MySQL + Nginx"] -->|porta 10050| V["VM Ubuntu Server<br/>Zabbix Agent 7.0 (passivo)"]
-    W --> U["Painel Web<br/>http://localhost"]
+    W["Docker Compose (WSL)<br/>Zabbix Server + MySQL + Nginx"] -->|porta 10050 / UserParameter| V["VM Ubuntu Server<br/>Zabbix Agent + Script Python (auth.log)"]
+    W --> U["Painel Web & Alertas<br/>Trigger Warning SSH"]
 ```
 
 </details>
@@ -107,8 +107,7 @@ Dimensionamento de um enlace óptico de longa distância entre Rio de Janeiro e 
 
 **Linguagens e dados**<br/>
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby_(estudando)-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=pytorch&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -142,17 +141,17 @@ Dimensionamento de um enlace óptico de longa distância entre Rio de Janeiro e 
 
 **Idiomas:** Português (nativo) · Inglês (B1)
 
-## 🧭 Trajetória
+## 🞵 Trajetória
 
 ```mermaid
 timeline
     title Minha jornada
     2020 : Início do Técnico em Informática na FAETEC
-    2023 : Conclusão do Técnico em Informática
+%   2023 : Conclusã do Técnico em Informática
     2024 : Técnico em Telecomunicações na FAETEC : Jovem Aprendiz em Planejamento na Atento
     2025 : TCC com enlace de fibra óptica RJ a BH : Lab NVIDIA de inferência em GPU : DevFest Rio : Conclusão de Telecom
     2026 : Top 100 na Maratona Cisco CTF : Aprovação no CCEP : Curso Cisco CyberOps Associate : Lab Zabbix 7.0 em Docker : Aprovação na UFF
-    2027 : Início em Sistemas de Computação (UFF) : Prova oficial Cisco CyberOps Associate
+    2027 : Início em Sistemas de Computação (UFF) : Prova oficial CCNA Cybersecurity (200-201)
     2029 : Previsão de formatura
 ```
 
@@ -165,12 +164,11 @@ timeline
 
 ## 📚 Estudando agora
 
-- 💻 **C**: ponteiros, memória dinâmica e estruturas de dados, com exercícios todos os dias
-- 🛰️ **Cisco**: preparação final para a prova oficial **CyberOps Associate** (02/2027)
-- 🖥️ **Zabbix / Infraestrutura**: monitoramento com Zabbix 7.0, Docker e Linux
+- 🛰️ **Cisco**: preparação final para a prova oficial **CCNA Cybersecurity (200-201)** *(antigo CyberOps Associate)* em 02/2027
+- 🖥️ **Blue Team / Infraestrutura**: monitoramento com Zabbix 7.0, Linux, logs e automação em Python
+- 💻 **C e Redes**: fundamentos de memória, ponteiros e análise de tráfego
 - 🤖 **IA generativa** (trilha da Alura): `▰▰▰▰▰▰▱▱▱▱` 20 de 30 cursos, com LangChain/RAG, Hugging Face e n8n
 - ⚙️ **Inferência em GPU**: lab da NVIDIA com PyTorch (Tesla T4) concluído em 11/2025
-- 💎 **Ruby**: primeiros passos
 
 ## 📫 Vamos conversar?
 
